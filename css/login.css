@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background: url('../bg.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.login-box {
+    width: 400px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+}
+
+h2 {
+    font-size: 2em;
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    margin-bottom: 25px;
+    border-bottom: 1px solid white;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px 5px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 1em;
+}
+
+.input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.remember-forget {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.remember-forget a {
+    color: white;
+    text-decoration: none;
+}
+
+.remember-forget a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* Login Button */
+button {
+    width: 100%;
+    height: 40px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    color: black;
+    transform: translateY(-2px);
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.register-link p {
+    color: #ff0000;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.register-btn {
+    display: inline-block;
+    width: 100%;
+    height: 40px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    font-size: 1em;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    line-height: 40px;
+    text-align: center;
+}
+
+.register-btn:hover {
+    background: #ffcc00;
+    box-shadow: 0 0 10px #000000;
+    color: white;
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
